@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="SecureMe helps people protect their digital lives through simple cybersecurity tips and password tools.">
+        <meta name="author" content="Avery Herrera">
+        <link rel = "stylesheet" href="SecureMe.css"><!--links to css file-->
+        <title> Secure Me | Empower Your Online Safety</title>
+    </head>
+
+    <body>
+        <header>
+        <h1>Secure Me</h1>
+        <p class="tagline">Empowering everyday people to take control of their online safety.</p>
+        <nav>
+         <ul>
+            <li><a href= "#about">About</a></li>
+            <li><a href= "#mission">Mission</a></li>
+            <li><a href= "#tips">Security Tips</a></li>
+            <li><a href= "#tools">Tools</a></li>
+            <li><a href= "#contact">Contact</a></li>
+            </ul>
+        </nav>
+        </header>
+    <!--main content-->
+    <main>
+        <!--About section-->
+        <section id="about">
+            <h2>About Secure Me</h2>
+            <p><strong>Secure Me</strong> was created by a student who believes cybersecurity should be simple, understandable, and accessible to everyone.</p>
+            <p>With so many people falling victim to scams, identity theft, and weak passwords, Secure Me was built to help you learn how to protect what matters most, your personal data and peace of mind.</p>
+        </section>
+
+        <!--About Mission-->
+        <section id="mission">
+            <h2>Our Mission</h2>
+            <p>Our mission is to <strong>make cybersecurity human</strong> by combining awareness, education, and simple digital tools that anyone can use. We believe that staying safe online should be as easy as locking your front door.</p>
+        </section>
+
+        <!--About tips-->
+        <section id="tips">
+            <h2>Top Security Tips</h2>
+            <ul>
+                <li><strong>Create unique passwords</strong> for every account and never use the same one twice.</li>
+                <li><strong>Turn on two-factor authentication</strong> for an extra layer of protection. </li>
+                <li><strong>Be cautious of suspicious links or emails</strong> in emails or messages that ask for personal info.</li>
+                <li><strong>Update your software and devices</strong> outdated apps can leave you exposed.</li>
+                <li><strong>Log out</strong> of public computers or shared devices after use.</li>
+            </ul>
+        </section>
+
+        <!--About tools-->
+        <section id="tools">
+            <h2>Password Strength checker</h2>
+            <p>Test your password to see how strong it is. This tool helps you understand how secure your passwords are before using them online.</p>
+            <input type="password" id="password" placeholder="Enter password">
+            <button onclick="checkPassword()">Check</button>
+
+            <div id="indicator">
+                <span class="circle" id="red"></span>
+                <span class="circle" id="yellow"></span>
+                <span class="circle" id="green"></span>
+            </div>
+
+            <p id="result"></p>
+        </section>
+
+        <!--About tips-->
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have a question or a suggestion for improving online safety? Reach out to us! Together we can make the internet safer.</p>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" placeholder="Your name" required>
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" placeholder="Your email" required>
+                
+                <label for="message">Message:</label>
+                <textarea id="message" rows="4" placeholder="Your message"></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Secure Me | Stay Safe Online</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+        </script>
+    <script src="SecureMe.js"></script>
+    </body>
+</html>
